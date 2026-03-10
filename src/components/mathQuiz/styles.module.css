@@ -1,0 +1,50 @@
+.container {
+  min-height: 360px;
+  display: flex;
+  justify-content: center;
+  padding-top: 40px;
+}
+
+.card {
+  width: 360px;
+  box-shadow:
+    0 4px 6px rgba(0, 0, 0, 0.5),
+    0 10px 20px rgba(0, 0, 0, 0.25);
+  border-radius: 14px;
+  padding: 18px;
+}
+
+.title {
+  margin: 0 0 32px;
+  text-align: center;
+}
+
+.score {
+  display: flex;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+.points {
+  font-weight: bold;
+}
+
+.reset {
+  margin-left: auto;
+  padding: 2px 10px;
+  font-size: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background: none;
+  cursor: pointer;
+  color: #666;
+}
+
+.reset:hover {
+  border-color: #999;
+  color: #333;
+}
+.task {
+  margin-bottom: 16px;
+  font-size: 18px;
+}
